@@ -153,7 +153,7 @@ es:{
  collabAdd:'+ Firma colaborador',collabRm:'Quitar firma colaborador',collabName:'Nombre del colaborador',collabSig:'Firma colaborador',
  collab2Add:'+ Segundo colaborador',collab2Rm:'Quitar segundo colaborador',collab2Name:'Nombre del segundo colaborador',collab2Sig:'Firma segundo colaborador',collab2L:'Colaborador 2',
  client2Add:'+ Segundo cliente',client2Rm:'Quitar segundo cliente',client2:'Nombre del segundo cliente',client2Sig:'Firma segundo cliente',client2L:'Cliente 2',
- clearSig:'Borrar firma',client:'Nombre cliente',clientSig:'Firma cliente',agentSig:'Firma agente',opt:'(opcional)',
+ clearSig:'Borrar firma',unsigned:'Sin firma',client:'Nombre cliente',clientSig:'Firma cliente',agentSig:'Firma agente',opt:'(opcional)',
  legal:LEGAL_ES,legalSign:'Al firmar, confirmo que he sido informado/a del tratamiento de mis datos personales.',
  fr1:'El cliente, al firmar este documento, confirma que ha realizado la visita a la propiedad indicada arriba.',
  frN:'El cliente, al firmar este documento, confirma que ha realizado las visitas a todas las propiedades indicadas arriba.',
@@ -162,7 +162,7 @@ es:{
  save:'Guardar visita',saving:'Guardando…',saved:'Visita guardada.',
  saveDraft:'Guardar borrador',draftSaved:'Borrador guardado. Puedes preparar otra ficha.',draftsT:n=>'Borradores ('+n+')',draftOpen:'Abrir',draftDelConfirm:'¿Eliminar este borrador?',draftOpenConfirm:'La ficha actual tiene datos sin guardar. ¿Abrir el borrador igualmente?',draftEditing:'Editando un borrador',newBlank:'Ficha en blanco',newBlankConfirm:'¿Vaciar la ficha? El borrador guardado no se modifica.',draftFail:'No hay espacio en el dispositivo para guardar el borrador.',draftNoProp:'Sin propiedad',draftEmpty:'La ficha está vacía: rellena algo antes de guardar el borrador.',
  needDate:'Indica la fecha.',noFuture:d=>'La fecha de la visita no puede ser posterior a hoy ('+d+'). Si es para otro día, guárdala como borrador.',futureHint:'Fecha futura: solo se puede guardar como borrador.',needProp:(i,multi)=>multi?'Propiedad '+i+': indica la referencia o el nombre de la propiedad.':'Indica la referencia o el nombre de la propiedad.',
- ownerInc:i=>'Propiedad '+i+': completa el nombre y la firma del propietario, o quita su firma.',collabInc:'Completa el nombre y la firma del colaborador, o quita su firma.',collab2Inc:'Completa el nombre y la firma del segundo colaborador, o quítalo.',collab2IncP:i=>'Propiedad '+i+': completa el nombre y la firma del segundo colaborador, o quítalo.',collabIncP:i=>'Propiedad '+i+': completa el nombre y la firma del colaborador, o quita su firma.',
+ ownerInc:i=>'Propiedad '+i+': hay una firma del propietario sin nombre. Escribe su nombre o borra la firma.',collabInc:'Hay una firma del colaborador sin nombre. Escribe su nombre o borra la firma.',collab2Inc:'Hay una firma del segundo colaborador sin nombre. Escribe su nombre o borra la firma.',collab2IncP:i=>'Propiedad '+i+': hay una firma del segundo colaborador sin nombre. Escribe su nombre o borra la firma.',collabIncP:i=>'Propiedad '+i+': hay una firma del colaborador sin nombre. Escribe su nombre o borra la firma.',
  needAgentSig:'Falta la firma del agente.',
  queued:'Sin conexión suficiente: la visita queda guardada en este dispositivo y se enviará sola cuando haya señal. No borres los datos del navegador.',
  queuedMem:'No hay espacio en el dispositivo: la visita NO se ha podido guardar en él. Se enviará cuando haya señal, pero no cierres ni recargues la app hasta entonces.',
@@ -196,7 +196,7 @@ en:{
  collabAdd:'+ Collaborator signature',collabRm:'Remove collaborator signature',collabName:'Collaborator name',collabSig:'Collaborator signature',
  collab2Add:'+ Second collaborator',collab2Rm:'Remove second collaborator',collab2Name:'Second collaborator name',collab2Sig:'Second collaborator signature',collab2L:'Collaborator 2',
  client2Add:'+ Second client',client2Rm:'Remove second client',client2:'Second client name',client2Sig:'Second client signature',client2L:'Client 2',
- clearSig:'Clear signature',client:'Client name',clientSig:'Client signature',agentSig:'Agent signature',opt:'(optional)',
+ clearSig:'Clear signature',unsigned:'Not signed',client:'Client name',clientSig:'Client signature',agentSig:'Agent signature',opt:'(optional)',
  legal:LEGAL_EN,legalSign:'By signing, I confirm that I have been informed of how my personal data will be processed.',
  fr1:'By signing this document, the client confirms that they have carried out the viewing of the property indicated above.',
  frN:'By signing this document, the client confirms that they have carried out the viewings of all the properties indicated above.',
@@ -205,7 +205,7 @@ en:{
  save:'Save viewing',saving:'Saving…',saved:'Viewing saved.',
  saveDraft:'Save draft',draftSaved:'Draft saved. You can prepare another one.',draftsT:n=>'Drafts ('+n+')',draftOpen:'Open',draftDelConfirm:'Delete this draft?',draftOpenConfirm:'The current form has unsaved data. Open the draft anyway?',draftEditing:'Editing a draft',newBlank:'Blank form',newBlankConfirm:'Clear the form? The saved draft is not changed.',draftFail:'There is no space on the device to save the draft.',draftNoProp:'No property',draftEmpty:'The form is empty: fill something in before saving the draft.',
  needDate:'Please enter the date.',noFuture:d=>'The viewing date cannot be later than today ('+d+'). If it is for another day, save it as a draft.',futureHint:'Future date: it can only be saved as a draft.',needProp:(i,multi)=>multi?'Property '+i+': enter the reference or the property name.':'Enter the reference or the property name.',
- ownerInc:i=>'Property '+i+': complete the owner name and signature, or remove the signature.',collabInc:'Complete the collaborator name and signature, or remove the signature.',collab2Inc:'Complete the second collaborator name and signature, or remove it.',collab2IncP:i=>'Property '+i+': complete the second collaborator name and signature, or remove it.',collabIncP:i=>'Property '+i+': complete the collaborator name and signature, or remove the signature.',
+ ownerInc:i=>'Property '+i+': there is an owner signature without a name. Enter the name or clear the signature.',collabInc:'There is a collaborator signature without a name. Enter the name or clear the signature.',collab2Inc:'There is a second collaborator signature without a name. Enter the name or clear the signature.',collab2IncP:i=>'Property '+i+': there is a second collaborator signature without a name. Enter the name or clear the signature.',collabIncP:i=>'Property '+i+': there is a collaborator signature without a name. Enter the name or clear the signature.',
  needAgentSig:'The agent signature is missing.',
  queued:'Not enough signal: the viewing is saved on this device and will be sent automatically when you have signal. Do not clear your browser data.',
  queuedMem:'There is no space left on the device: the viewing could NOT be saved on it. It will be sent when you have signal, but do not close or reload the app until then.',
@@ -544,11 +544,12 @@ async function buildPdf(list){
     const sigRows=(v,P)=>{
       const cl=[{l:P('pClientSig'),s:v.clientSig,n:v.client}];if(has2(v))cl.push({l:P('pClient2Sig'),s:v.client2Sig,n:v.client2});
       const ag=[{l:P('pAgentSig'),s:v.agentSig,n:nombre(v.agentEmail)}];
-      if(v.collabSig)ag.push({l:P('pCollabSig'),s:v.collabSig,n:v.collabName});
-      if(v.collab2Sig)ag.push({l:P('pCollab2Sig'),s:v.collab2Sig,n:v.collab2Name});
+      if(v.collabSig||v.collabName)ag.push({l:P('pCollabSig'),s:v.collabSig,n:v.collabName,u:!v.collabSig});
+      if(v.collab2Sig||v.collab2Name)ag.push({l:P('pCollab2Sig'),s:v.collab2Sig,n:v.collab2Name,u:!v.collab2Sig});
       return cl.length+ag.length<=3?[cl.concat(ag)]:[cl,ag];
     };
-    const pSigs=p=>[p.ownerSig,p.collabSig,p.collab2Sig].some(Boolean);
+    // Propietario y colaboradores de la propiedad: aparecen si tienen nombre, aunque no hayan firmado
+    const pSigs=p=>[p.ownerName,p.ownerSig,p.collabName,p.collabSig,p.collab2Name,p.collab2Sig].some(Boolean);
     const hSheet=v=>{
       const ps=getProps(v);let h=26;
       d.setFontSize(10);d.setFont(undefined,'bold');
@@ -574,15 +575,16 @@ async function buildPdf(list){
         d.text(nm,15,y);d.setFont(undefined,'normal');if(p.property&&p.ref)d.text(P('refP')+' '+p.ref,195,y,{align:'right'});y+=nm.length*4.6+2;
         if(has){
           const it=[];
-          if(p.ownerSig)it.push({n:p.ownerName,s:p.ownerSig,a:P('ownerL')+':',b:P('ownerSig')});
-          if(p.collabSig)it.push({n:p.collabName,s:p.collabSig,a:P('collabL')+':',b:P('collabSig')});
-          if(p.collab2Sig)it.push({n:p.collab2Name,s:p.collab2Sig,a:P('collab2L')+':',b:P('collab2Sig')});
+          if(p.ownerSig||p.ownerName)it.push({n:p.ownerName,s:p.ownerSig,a:P('ownerL')+':',b:P('ownerSig')});
+          if(p.collabSig||p.collabName)it.push({n:p.collabName,s:p.collabSig,a:P('collabL')+':',b:P('collabSig')});
+          if(p.collab2Sig||p.collab2Name)it.push({n:p.collab2Name,s:p.collab2Sig,a:P('collab2L')+':',b:P('collab2Sig')});
           const y0=y,stp=it.length>2?60:90;
           it.forEach((o,i)=>{
             const x=(it.length>2?15:20)+i*stp;let yy=y0;
             d.setFontSize(9);d.setFont(undefined,'normal');d.text(d.splitTextToSize(o.a+' '+(o.n||''),stp-8)[0],x,yy);yy+=5;
             d.setFontSize(7.5);d.setTextColor(120);d.text(o.b,x,yy);d.setTextColor(0);yy+=1.5;
             if(sigOk(o.s)){try{d.addImage(o.s,'PNG',x,yy,50,16.7)}catch(e){}}
+            else{d.setFontSize(8.5);d.setFont(undefined,'normal');d.setTextColor(120);d.text(P('unsigned'),x,yy+10);d.setTextColor(0);d.setFont(undefined,'normal')}
             yy+=17.5;d.setDrawColor(150);d.setLineWidth(0.2);d.line(x,yy,x+55,yy);
           });
           y=y0+27;
@@ -599,7 +601,7 @@ async function buildPdf(list){
         if(ri)y+=4;
         const three=row.length>2,cx=three?[15,78,141]:[15,110],iw=three?48:60,ih=iw/3,lw=three?50:75;
         row.forEach((o,i)=>label(o.l,cx[i]));y+=2;
-        row.forEach((o,i)=>{if(sigOk(o.s)){try{d.addImage(o.s,'PNG',cx[i],y,iw,ih)}catch(e){}}});
+        row.forEach((o,i)=>{if(sigOk(o.s)){try{d.addImage(o.s,'PNG',cx[i],y,iw,ih)}catch(e){}}else if(o.u){d.setFontSize(8.5);d.setFont(undefined,'normal');d.setTextColor(120);d.text(P('unsigned'),cx[i],y+12);d.setTextColor(0);d.setFont(undefined,'normal')}});
         y+=21;d.setDrawColor(150);d.setLineWidth(0.2);row.forEach((o,i)=>d.line(cx[i],y,cx[i]+lw,y));y+=4.5;
         d.setFontSize(8);d.setFont(undefined,'normal');row.forEach((o,i)=>d.text(d.splitTextToSize(String(o.n||''),lw)[0]||'',cx[i],y));y+=7;
       });
@@ -768,7 +770,7 @@ function draw(){
   const page=f.slice(0,shown);
   $('list').innerHTML=page.map(v=>{
     const ps=getProps(v),multi=ps.length>1,own=!!(me&&v.agentUid===me.uid),c=cur(v);
-    const sg=(nm,sig,lab,cap)=>sig?`<div class="mu">${esc(t(lab))}: <b>${esc(nm||'')}</b></div><div class="sigs">${sigFig(sig,t(cap))}</div>`:'';
+    const sg=(nm,sig,lab,cap)=>sig||nm?`<div class="mu">${esc(t(lab))}: <b>${esc(nm||'')}</b>${sig?'':` · ${esc(t('unsigned'))}`}</div>${sig?`<div class="sigs">${sigFig(sig,t(cap))}</div>`:''}`:'';
     const plist=ps.map((p,k)=>`<div style="margin-top:6px"><span class="mu">${esc(t('propL'))}${multi?' '+(k+1):''}:</span> <b>${esc(p.property||p.ref||'—')}</b>${multi&&p.property&&p.ref?` <span class="mu">(Ref. ${esc(p.ref)})</span>`:''}${sg(p.ownerName,p.ownerSig,'ownerL','ownerSig')}${sg(p.collabName,p.collabSig,'collabL','collabSig')}${sg(p.collab2Name,p.collab2Sig,'collab2L','collab2Sig')}</div>`).join('');
     const refs=ps.map(p=>p.ref).filter(Boolean),head=refs.length?'Ref. '+refs.map(esc).join(' · '):ps.map(p=>esc(p.property||'—')).join(' · ');
     let fb='';
@@ -783,7 +785,7 @@ function draw(){
   ${plist}
   <div style="margin-top:6px"><span class="mu">${esc(t('clientL'))}:</span> <b>${v.client?esc(v.client):'—'}</b></div>${v.client2?`<div><span class="mu">${esc(t('client2L'))}:</span> <b>${esc(v.client2)}</b></div>`:''}
   <div><span class="mu">${esc(t('agentL'))}:</span> <b>${esc(nombre(v.agentEmail))}</b></div>
-  <div class="sigs">${v.clientSig?sigFig(v.clientSig,t('clientSig')):`<div class="mu" style="align-self:center">${esc(t('clientUnsigned'))}</div>`}${v.client2Sig?sigFig(v.client2Sig,t('client2Sig'),v.client2?' · '+esc(v.client2):''):''}${sigFig(v.agentSig,t('agentSig'))}${v.collabSig?sigFig(v.collabSig,t('collabSig'),v.collabName?' · '+esc(v.collabName):''):''}${v.collab2Sig?sigFig(v.collab2Sig,t('collab2Sig'),v.collab2Name?' · '+esc(v.collab2Name):''):''}</div>
+  <div class="sigs">${v.clientSig?sigFig(v.clientSig,t('clientSig')):`<div class="mu" style="align-self:center">${esc(t('clientUnsigned'))}</div>`}${v.client2Sig?sigFig(v.client2Sig,t('client2Sig'),v.client2?' · '+esc(v.client2):''):''}${sigFig(v.agentSig,t('agentSig'))}${v.collabSig?sigFig(v.collabSig,t('collabSig'),v.collabName?' · '+esc(v.collabName):''):''}${v.collab2Sig?sigFig(v.collab2Sig,t('collab2Sig'),v.collab2Name?' · '+esc(v.collab2Name):''):''}</div>${v.collabName&&!v.collabSig?`<div class="mu">${esc(t('collabSig'))} · ${esc(v.collabName)}: ${esc(t('unsigned'))}</div>`:''}${v.collab2Name&&!v.collab2Sig?`<div class="mu">${esc(t('collab2Sig'))} · ${esc(v.collab2Name)}: ${esc(t('unsigned'))}</div>`:''}
   ${fb}
   ${crmLine(v,own)}
   <div class="acts"><button data-act="pdf" data-id="${esc(v.id)}">${esc(t('dlPdf'))}</button><button data-act="share" data-id="${esc(v.id)}">${esc(t('shPdf'))}</button>${own?`<button data-act="del" data-id="${esc(v.id)}">${esc(t('del'))}</button>`:''}</div></div>`}).join('');
@@ -840,8 +842,10 @@ $('save').onclick=async()=>{
       const sg=SG[k];if($(sg.w+n).hidden)continue;
       const nm=$(sg.n+n).value.trim(),has=!pads[sg.p+n].empty();
       if(!nm&&!has)continue;
-      if(!nm||!has)return msg(t({o:'ownerInc',c:'collabIncP',d:'collab2IncP'}[k],idx));
-      if(k==='o'){p.ownerName=nm;p.ownerSig=pads['os'+n].data()}else if(k==='c'){p.collabName=nm;p.collabSig=pads['cs'+n].data()}else{p.collab2Name=nm;p.collab2Sig=pads['ds'+n].data()}
+      // Solo la firma del agente es obligatoria: el nombre puede ir sin firma, pero una firma necesita su nombre
+      if(!nm)return msg(t({o:'ownerInc',c:'collabIncP',d:'collab2IncP'}[k],idx));
+      const sig=has?pads[sg.p+n].data():'';
+      if(k==='o'){p.ownerName=nm;if(sig)p.ownerSig=sig}else if(k==='c'){p.collabName=nm;if(sig)p.collabSig=sig}else{p.collab2Name=nm;if(sig)p.collab2Sig=sig}
     }
     props.push(p);
   }
@@ -852,11 +856,11 @@ $('save').onclick=async()=>{
   if(pads.sa.empty())return msg(t('needAgentSig'));
   if(!$('cvw').hidden){
     const cn=$('cvn').value.trim(),ch=!pads.cvs.empty();
-    if(cn||ch){if(!cn||!ch)return msg(t('collabInc'));v.collabName=cn;v.collabSig=pads.cvs.data()}
+    if(cn||ch){if(!cn)return msg(t('collabInc'));v.collabName=cn;if(ch)v.collabSig=pads.cvs.data()}
   }
   if(!$('cv2w').hidden){
     const cn=$('cv2n').value.trim(),ch=!pads.cv2s.empty();
-    if(cn||ch){if(!cn||!ch)return msg(t('collab2Inc'));v.collab2Name=cn;v.collab2Sig=pads.cv2s.data()}
+    if(cn||ch){if(!cn)return msg(t('collab2Inc'));v.collab2Name=cn;if(ch)v.collab2Sig=pads.cv2s.data()}
   }
   // Segundo cliente: nombre y firma opcionales; solo va a las notas del CRM y al PDF, sin vincular
   if(!$('c2w').hidden){const c2=$('c2').value.trim();if(c2)v.client2=c2;if(!pads.sc2.empty())v.client2Sig=pads.sc2.data()}
