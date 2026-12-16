@@ -544,11 +544,12 @@ async function buildPdf(list){
     const sigRows=(v,P)=>{
       const cl=[{l:P('pClientSig'),s:v.clientSig,n:v.client}];if(has2(v))cl.push({l:P('pClient2Sig'),s:v.client2Sig,n:v.client2});
       const ag=[{l:P('pAgentSig'),s:v.agentSig,n:nombre(v.agentEmail)}];
-      if(v.collabSig||v.collabName)ag.push({l:P('pCollabSig'),s:v.collabSig,n:v.collabName,u:!v.collabSig});
-      if(v.collab2Sig||v.collab2Name)ag.push({l:P('pCollab2Sig'),s:v.collab2Sig,n:v.collab2Name,u:!v.collab2Sig});
+      if(v.collabSig||v.collabName)ag.push({l:P('pCollabSig'),s:v.collabSig,n:v.collabName});
+      if(v.collab2Sig||v.collab2Name)ag.push({l:P('pCollab2Sig'),s:v.collab2Sig,n:v.collab2Name});
       return cl.length+ag.length<=3?[cl.concat(ag)]:[cl,ag];
     };
     // Propietario y colaboradores de la propiedad: aparecen si tienen nombre, aunque no hayan firmado
+    // (sin firma, el hueco queda en blanco para poder firmar el PDF después, p. ej. con Adobe)
     const pSigs=p=>[p.ownerName,p.ownerSig,p.collabName,p.collabSig,p.collab2Name,p.collab2Sig].some(Boolean);
     const hSheet=v=>{
       const ps=getProps(v);let h=26;
@@ -584,7 +585,6 @@ async function buildPdf(list){
             d.setFontSize(9);d.setFont(undefined,'normal');d.text(d.splitTextToSize(o.a+' '+(o.n||''),stp-8)[0],x,yy);yy+=5;
             d.setFontSize(7.5);d.setTextColor(120);d.text(o.b,x,yy);d.setTextColor(0);yy+=1.5;
             if(sigOk(o.s)){try{d.addImage(o.s,'PNG',x,yy,50,16.7)}catch(e){}}
-            else{d.setFontSize(8.5);d.setFont(undefined,'normal');d.setTextColor(120);d.text(P('unsigned'),x,yy+10);d.setTextColor(0);d.setFont(undefined,'normal')}
             yy+=17.5;d.setDrawColor(150);d.setLineWidth(0.2);d.line(x,yy,x+55,yy);
           });
           y=y0+27;
@@ -601,7 +601,7 @@ async function buildPdf(list){
         if(ri)y+=4;
         const three=row.length>2,cx=three?[15,78,141]:[15,110],iw=three?48:60,ih=iw/3,lw=three?50:75;
         row.forEach((o,i)=>label(o.l,cx[i]));y+=2;
-        row.forEach((o,i)=>{if(sigOk(o.s)){try{d.addImage(o.s,'PNG',cx[i],y,iw,ih)}catch(e){}}else if(o.u){d.setFontSize(8.5);d.setFont(undefined,'normal');d.setTextColor(120);d.text(P('unsigned'),cx[i],y+12);d.setTextColor(0);d.setFont(undefined,'normal')}});
+        row.forEach((o,i)=>{if(sigOk(o.s)){try{d.addImage(o.s,'PNG',cx[i],y,iw,ih)}catch(e){}}});
         y+=21;d.setDrawColor(150);d.setLineWidth(0.2);row.forEach((o,i)=>d.line(cx[i],y,cx[i]+lw,y));y+=4.5;
         d.setFontSize(8);d.setFont(undefined,'normal');row.forEach((o,i)=>d.text(d.splitTextToSize(String(o.n||''),lw)[0]||'',cx[i],y));y+=7;
       });
